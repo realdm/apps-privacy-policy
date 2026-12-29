@@ -12,7 +12,7 @@ This policy covers Dues, a bill and subscription tracker for Android.
 
 - What you enter in Dues is stored on your phone. We have no server and never receive it.
 - There are no accounts, no ads and no crash reporting tools of ours.
-- Dues reports up to five anonymous milestones, such as "a first bill was added", so we can see whether the app is useful. They never say what you added, and you can switch them off.
+- Dues reports up to five anonymous milestones, such as "a first bill was added", so we can see whether the app is useful. They never say what you added, and the app shows you every one it has sent.
 - Dues never connects to your bank or to the companies you pay.
 - The app goes online for four things: company logos, exchange rates, Google Play purchases and those milestones.
 - Your prices, payment dates and notes are never sent over the internet by the app.
@@ -59,7 +59,7 @@ Each one is sent at most once. It contains the milestone's name, the time, the a
 
 Milestones never include names of bills, subscriptions or companies, categories, amounts, payment dates or notes. We ask Mixpanel not to work out a location from your IP address. Mixpanel stores this information in the United States.
 
-This is on when you install Dues, and the first milestone is sent when you first open the app. To stop it, switch **Share anonymous usage** off in Settings. Nothing more is sent, and the random ID is deleted from your phone.
+The first milestone is sent when you first open the app. Milestones can't be switched off. **Anonymous usage** in Settings lists every milestone sent from your phone, with its time, the exact data and your random ID. Uninstalling Dues, or clearing its storage, deletes the ID from your phone.
 
 ## 4. Reminders
 
@@ -88,7 +88,7 @@ Your records stay on your phone until you delete them. You can delete a bill or 
 
 We have no copy of your records, so we can't recover, view or delete them for you.
 
-Milestones already sent stay in our Mixpanel account. They carry only a random ID, so we can't tell which ones came from you.
+Milestones already sent stay in our Mixpanel account. They carry only a random ID, so we can't tell which ones came from you unless you give us that ID. To have them deleted, email us the ID shown under **Anonymous usage** in Settings. Copy it before you uninstall Dues, because it can't be recovered afterwards.
 
 ## 8. Security
 

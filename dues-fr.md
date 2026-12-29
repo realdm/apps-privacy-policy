@@ -12,7 +12,7 @@ Cette politique s’applique à Dues, une application Android de suivi des factu
 
 - Ce que vous entrez dans Dues est enregistré sur votre téléphone. Nous n’avons aucun serveur et ne le recevons jamais.
 - Il n’y a ni compte, ni publicité, ni outil de rapport de plantage de notre part.
-- Dues signale au plus cinq étapes anonymes, comme « une première facture a été ajoutée », pour nous aider à savoir si l’application est utile. Elles ne disent jamais ce que vous avez ajouté, et vous pouvez les désactiver.
+- Dues signale au plus cinq étapes anonymes, comme « une première facture a été ajoutée », pour nous aider à savoir si l’application est utile. Elles ne disent jamais ce que vous avez ajouté, et l’application vous montre toutes celles qu’elle a envoyées.
 - Dues ne se connecte jamais à votre banque ni aux entreprises que vous payez.
 - L’application se connecte à Internet pour quatre choses : les logos des entreprises, les taux de change, les achats Google Play et ces étapes.
 - L’application n’envoie jamais vos prix, vos dates de paiement ni vos notes par Internet.
@@ -59,7 +59,7 @@ Chaque étape est envoyée une seule fois au maximum. Elle contient son nom, l�
 
 Les étapes ne contiennent jamais le nom de vos factures, de vos abonnements ou des entreprises, ni les catégories, les montants, les dates de paiement ou les notes. Nous demandons à Mixpanel de ne pas déduire d’emplacement à partir de votre adresse IP. Mixpanel conserve ces renseignements aux États-Unis.
 
-Cette option est activée à l’installation, et la première étape est envoyée à la première ouverture de l’application. Pour l’arrêter, désactivez **Partager l’utilisation anonyme** dans les paramètres. Plus rien n’est alors envoyé, et l’identifiant aléatoire est supprimé de votre téléphone.
+La première étape est envoyée à la première ouverture de l’application. Ces étapes ne peuvent pas être désactivées. **Utilisation anonyme**, dans les paramètres, présente chaque étape envoyée depuis votre téléphone, avec l’heure, les données exactes et votre identifiant aléatoire. Désinstaller Dues, ou effacer ses données, supprime l’identifiant de votre téléphone.
 
 ## 4. Rappels
 
@@ -88,7 +88,7 @@ Vos données restent sur votre téléphone jusqu’à ce que vous les supprimiez
 
 Nous n’avons aucune copie de ce que vous avez entré dans Dues : nous ne pouvons donc pas le récupérer, le consulter ni le supprimer pour vous.
 
-Les étapes déjà envoyées restent dans notre compte Mixpanel. Elles ne portent qu’un identifiant aléatoire : nous ne pouvons pas savoir lesquelles viennent de vous.
+Les étapes déjà envoyées restent dans notre compte Mixpanel. Elles ne portent qu’un identifiant aléatoire : nous ne pouvons pas savoir lesquelles viennent de vous, sauf si vous nous donnez cet identifiant. Pour les faire supprimer, envoyez-nous par courriel l’identifiant affiché sous **Utilisation anonyme** dans les paramètres. Copiez-le avant de désinstaller Dues, car il ne pourra pas être récupéré ensuite.
 
 ## 8. Sécurité
 
