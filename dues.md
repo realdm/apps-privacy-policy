@@ -12,7 +12,7 @@ This policy covers Dues, a bill and subscription tracker for Android.
 
 - What you enter in Dues is stored on your phone. We have no server and never receive it.
 - There are no accounts, no ads and no crash reporting tools of ours.
-- Dues reports up to five anonymous milestones, such as "a first bill was added", so we can see whether the app is useful. They never say what you added. The app shows you every one it has sent, and you can switch them off.
+- Dues reports up to five anonymous milestones, such as "a first bill was added", so we can see whether the app is useful, and roughly where it is used. They never say what you added. The app shows you every one it has sent, and you can switch them off.
 - Dues never connects to your bank or to the companies you pay.
 - The app goes online for four things: company logos, exchange rates, Google Play purchases and those milestones.
 - Your prices, payment dates and notes are never sent over the internet by the app.
@@ -57,9 +57,9 @@ Dues tells Mixpanel, an analytics service, when each of these happens for the fi
 
 Each one is sent at most once. It contains the milestone's name, the time, the app version and a random ID created for this installation. The ID isn't based on your phone, your Google account or anything you entered, and we don't use an advertising ID.
 
-Milestones never include names of bills, subscriptions or companies, categories, amounts, payment dates or notes. We ask Mixpanel not to work out a location from your IP address. Mixpanel stores this information in the United States.
+Milestones never include names of bills, subscriptions or companies, categories, amounts, payment dates or notes. From version 1.0.4, Mixpanel uses the IP address each milestone comes from to add an approximate city, region and country, so we can see where Dues is used. Mixpanel says it doesn't keep the IP address itself. Dues never asks for your phone's location. Mixpanel stores this information in the United States.
 
-The first milestone is sent when you first open the app. From version 1.0.3, you can switch milestones off at any time under **Anonymous usage** in Settings: nothing more is sent, and any still waiting to go are deleted. The same screen lists every milestone sent from your phone, with its time, the exact data and your random ID, and keeps that list after you switch off. Uninstalling Dues, or clearing its storage, deletes the ID from your phone.
+The first milestone is sent when you first open the app. From version 1.0.3, you can switch milestones off at any time under **Anonymous usage** in Settings: nothing more is sent, and any still waiting to go are deleted. The same screen lists every milestone sent from your phone, with its time, the exact data your phone sent and your random ID, and keeps that list after you switch off. Uninstalling Dues, or clearing its storage, deletes the ID from your phone.
 
 ## 4. Reminders
 
