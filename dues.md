@@ -1,0 +1,87 @@
+# Privacy Policy
+
+*Last updated: December 28, 2026*
+
+This policy covers Dues, a bill and subscription tracker for Android.
+
+- **App:** Dues: Bills & Subscriptions
+- **Developer:** ABCDARIO
+- **Email:** privacy@abcdar.io
+
+## 1. Summary
+
+- What you enter in Dues is stored on your phone. We have no server and never receive it.
+- There are no accounts, no ads and no analytics or crash reporting tools of ours.
+- Dues never connects to your bank or to the companies you pay.
+- The app goes online for three things: company logos, exchange rates and Google Play purchases.
+- Your prices, payment dates and notes are never sent over the internet by the app.
+
+## 2. Information stored on your phone
+
+Dues saves what you enter: the names of your bills and subscriptions, websites, prices, payment dates, categories, notes, price history and your settings, including your payday if you set one. It also keeps downloaded logos, the latest exchange rates and whether you have bought the lifetime unlock.
+
+The app opts out of Android's automatic cloud backup, so your records are not copied to your Google account that way.
+
+## 3. Information sent over the internet
+
+Like any internet service, each service below can see the IP address a request comes from, along with basic technical details such as the Android version.
+
+### Company logos (Brandfetch)
+
+To show a logo, Dues asks Brandfetch for it using the company's website address, such as netflix.com. This happens for the bills and subscriptions you add with a website and for the companies shown on the Add screen. Some logos are built into the app and need no request. Brandfetch can therefore see which logos were requested from your IP address.
+
+If you choose to search online for a company, the name you typed is sent to Brandfetch.
+
+Your prices, dates and notes are not included. You can switch **Company logos** off in Settings. That also turns off online search, so nothing more is sent to Brandfetch.
+
+### Exchange rates (Frankfurter)
+
+About once a day when you use it, Dues downloads currency rates from Frankfurter. The request is the same for everyone and says nothing about your currencies, bills or subscriptions.
+
+### Purchases (Google Play)
+
+Google Play handles the one-time purchase. We don't receive your card details. Google shows us order information, such as the order number, the date, the price and the country. Google's billing software, which is part of the app, may also send Google technical information about how it is working.
+
+Dues checks with Google Play on your phone whether you own the unlock. We don't send your purchase to a server of ours.
+
+## 4. Reminders
+
+If you turn reminders on, your phone creates them itself. They show the bill or subscription's name and price, and may be visible on your lock screen, depending on your phone's settings. If you hide amounts in the app, reminders hide the price too.
+
+## 5. Backups
+
+Dues only creates a backup when you ask for one. You choose where to save the file. If you pick a cloud folder, that provider stores it under its own policy.
+
+**The backup file is not encrypted.** Anyone who can open it can read it, so keep it somewhere you trust. Dues signs the file so it can tell if it was changed after it was saved, and won't restore one that was.
+
+## 6. Services that receive data
+
+These companies handle data under their own policies:
+
+- [Brandfetch](https://brandfetch.com/): company logos and company search
+- [Frankfurter](https://frankfurter.dev/): exchange rates
+- [Google](https://policies.google.com/privacy): Google Play purchases
+
+We don't sell your data, and we don't share it with anyone else.
+
+## 7. Keeping and deleting your data
+
+Your records stay on your phone until you delete them. You can delete a bill or subscription in the app at any time. Uninstalling Dues, or clearing its storage in Android's settings, removes everything it saved on the phone. Backup files you saved elsewhere stay until you delete them.
+
+We have no copy of your records, so we can't recover, view or delete them for you.
+
+## 8. Security
+
+Requests to these services are encrypted in transit. On your phone, your records are protected by Android's app storage and your screen lock. No method of storing data is completely secure.
+
+## 9. Children
+
+Dues is not directed at children, and we don't knowingly collect personal information from them.
+
+## 10. Changes to this policy
+
+If this policy changes, we will update the date at the top. If the app starts collecting or sending something new, we will update this policy before that version is released.
+
+## 11. Contact
+
+For privacy questions, email privacy@abcdar.io. If you write to us, we use your email address and message only to reply.
