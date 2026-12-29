@@ -1,6 +1,6 @@
 # Privacy Policy
 
-*Last updated: December 28, 2026*
+*Last updated: December 29, 2026*
 
 This policy covers Dues, a bill and subscription tracker for Android.
 
@@ -11,9 +11,10 @@ This policy covers Dues, a bill and subscription tracker for Android.
 ## 1. Summary
 
 - What you enter in Dues is stored on your phone. We have no server and never receive it.
-- There are no accounts, no ads and no analytics or crash reporting tools of ours.
+- There are no accounts, no ads and no crash reporting tools of ours.
+- Dues reports up to five anonymous milestones, such as "a first bill was added", so we can see whether the app is useful. They never say what you added, and you can switch them off.
 - Dues never connects to your bank or to the companies you pay.
-- The app goes online for three things: company logos, exchange rates and Google Play purchases.
+- The app goes online for four things: company logos, exchange rates, Google Play purchases and those milestones.
 - Your prices, payment dates and notes are never sent over the internet by the app.
 
 ## 2. Information stored on your phone
@@ -44,6 +45,22 @@ Google Play handles the one-time purchase. We don't receive your card details. G
 
 Dues checks with Google Play on your phone whether you own the unlock. We don't send your purchase to a server of ours.
 
+### Usage milestones (Mixpanel)
+
+Dues tells Mixpanel, an analytics service, when each of these happens for the first time on your phone:
+
+- the app is opened
+- a first bill or subscription is added
+- a payday is set
+- the payment screen is opened
+- the lifetime unlock is bought
+
+Each one is sent at most once. It contains the milestone's name, the time, the app version and a random ID created for this installation. The ID isn't based on your phone, your Google account or anything you entered, and we don't use an advertising ID.
+
+Milestones never include names of bills, subscriptions or companies, categories, amounts, payment dates or notes. We ask Mixpanel not to work out a location from your IP address. Mixpanel stores this information in the United States.
+
+This is on when you install Dues, and the first milestone is sent when you first open the app. To stop it, switch **Share anonymous usage** off in Settings. Nothing more is sent, and the random ID is deleted from your phone.
+
 ## 4. Reminders
 
 If you turn reminders on, your phone creates them itself. They show the bill or subscription's name and price, and may be visible on your lock screen, depending on your phone's settings. If you hide amounts in the app, reminders hide the price too.
@@ -61,6 +78,7 @@ These companies handle data under their own policies:
 - [Brandfetch](https://brandfetch.com/): company logos and company search
 - [Frankfurter](https://frankfurter.dev/): exchange rates
 - [Google](https://policies.google.com/privacy): Google Play purchases
+- [Mixpanel](https://mixpanel.com/legal/privacy-policy/): usage milestones
 
 We don't sell your data, and we don't share it with anyone else.
 
@@ -69,6 +87,8 @@ We don't sell your data, and we don't share it with anyone else.
 Your records stay on your phone until you delete them. You can delete a bill or subscription in the app at any time. Uninstalling Dues, or clearing its storage in Android's settings, removes everything it saved on the phone. Backup files you saved elsewhere stay until you delete them.
 
 We have no copy of your records, so we can't recover, view or delete them for you.
+
+Milestones already sent stay in our Mixpanel account. They carry only a random ID, so we can't tell which ones came from you.
 
 ## 8. Security
 

@@ -1,6 +1,6 @@
 # Politique de confidentialité
 
-*Dernière mise à jour : 28 décembre 2026*
+*Dernière mise à jour : 29 décembre 2026*
 
 Cette politique s’applique à Dues, une application Android de suivi des factures et des abonnements.
 
@@ -11,9 +11,10 @@ Cette politique s’applique à Dues, une application Android de suivi des factu
 ## 1. En bref
 
 - Ce que vous entrez dans Dues est enregistré sur votre téléphone. Nous n’avons aucun serveur et ne le recevons jamais.
-- Il n’y a ni compte, ni publicité, ni outil d’analyse ou de rapport de plantage de notre part.
+- Il n’y a ni compte, ni publicité, ni outil de rapport de plantage de notre part.
+- Dues signale au plus cinq étapes anonymes, comme « une première facture a été ajoutée », pour nous aider à savoir si l’application est utile. Elles ne disent jamais ce que vous avez ajouté, et vous pouvez les désactiver.
 - Dues ne se connecte jamais à votre banque ni aux entreprises que vous payez.
-- L’application se connecte à Internet pour trois choses : les logos des entreprises, les taux de change et les achats Google Play.
+- L’application se connecte à Internet pour quatre choses : les logos des entreprises, les taux de change, les achats Google Play et ces étapes.
 - L’application n’envoie jamais vos prix, vos dates de paiement ni vos notes par Internet.
 
 ## 2. Renseignements enregistrés sur votre téléphone
@@ -44,6 +45,22 @@ Google Play s’occupe de l’achat unique. Nous ne recevons pas les renseigneme
 
 Dues vérifie auprès de Google Play, sur votre téléphone, si vous avez acheté l’accès à vie. Nous n’envoyons pas votre achat à un serveur qui nous appartient.
 
+### Étapes d’utilisation (Mixpanel)
+
+Dues indique à Mixpanel, un service d’analyse, quand chacune de ces étapes se produit pour la première fois sur votre téléphone :
+
+- l’application est ouverte
+- une première facture ou un premier abonnement est ajouté
+- un jour de paie est défini
+- l’écran de paiement est ouvert
+- l’accès à vie est acheté
+
+Chaque étape est envoyée une seule fois au maximum. Elle contient son nom, l’heure, la version de l’application et un identifiant aléatoire créé pour cette installation. Cet identifiant ne provient ni de votre téléphone, ni de votre compte Google, ni de ce que vous avez entré, et nous n’utilisons pas d’identifiant publicitaire.
+
+Les étapes ne contiennent jamais le nom de vos factures, de vos abonnements ou des entreprises, ni les catégories, les montants, les dates de paiement ou les notes. Nous demandons à Mixpanel de ne pas déduire d’emplacement à partir de votre adresse IP. Mixpanel conserve ces renseignements aux États-Unis.
+
+Cette option est activée à l’installation, et la première étape est envoyée à la première ouverture de l’application. Pour l’arrêter, désactivez **Partager l’utilisation anonyme** dans les paramètres. Plus rien n’est alors envoyé, et l’identifiant aléatoire est supprimé de votre téléphone.
+
 ## 4. Rappels
 
 Si vous activez les rappels, votre téléphone les crée lui-même. Ils affichent le nom et le prix de la facture ou de l’abonnement et peuvent être visibles sur l’écran de verrouillage, selon les paramètres de votre téléphone. Si vous masquez les montants dans l’application, les rappels masquent aussi le prix.
@@ -61,6 +78,7 @@ Ces entreprises traitent les données selon leurs propres politiques :
 - [Brandfetch](https://brandfetch.com/) : logos et recherche d’entreprises
 - [Frankfurter](https://frankfurter.dev/) : taux de change
 - [Google](https://policies.google.com/privacy) : achats Google Play
+- [Mixpanel](https://mixpanel.com/legal/privacy-policy/) : étapes d’utilisation
 
 Nous ne vendons pas vos données et ne les communiquons à personne d’autre.
 
@@ -69,6 +87,8 @@ Nous ne vendons pas vos données et ne les communiquons à personne d’autre.
 Vos données restent sur votre téléphone jusqu’à ce que vous les supprimiez. Vous pouvez supprimer une facture ou un abonnement dans l’application à tout moment. Désinstaller Dues, ou effacer ses données dans les paramètres d’Android, supprime tout ce que l’application a enregistré sur le téléphone. Les sauvegardes enregistrées ailleurs y restent jusqu’à ce que vous les supprimiez.
 
 Nous n’avons aucune copie de ce que vous avez entré dans Dues : nous ne pouvons donc pas le récupérer, le consulter ni le supprimer pour vous.
+
+Les étapes déjà envoyées restent dans notre compte Mixpanel. Elles ne portent qu’un identifiant aléatoire : nous ne pouvons pas savoir lesquelles viennent de vous.
 
 ## 8. Sécurité
 
