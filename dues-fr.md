@@ -12,7 +12,7 @@ Cette politique s’applique à Dues, une application Android de suivi des factu
 
 - Ce que vous entrez dans Dues est enregistré sur votre téléphone. Nous n’avons aucun serveur et ne le recevons jamais.
 - Il n’y a ni compte, ni publicité, ni outil de rapport de plantage de notre part.
-- Dues signale au plus cinq étapes anonymes, comme « une première facture a été ajoutée », pour nous aider à savoir si l’application est utile. Elles ne disent jamais ce que vous avez ajouté, et l’application vous montre toutes celles qu’elle a envoyées.
+- Dues signale au plus cinq étapes anonymes, comme « une première facture a été ajoutée », pour nous aider à savoir si l’application est utile. Elles ne disent jamais ce que vous avez ajouté. L’application vous montre toutes celles qu’elle a envoyées, et vous pouvez les désactiver.
 - Dues ne se connecte jamais à votre banque ni aux entreprises que vous payez.
 - L’application se connecte à Internet pour quatre choses : les logos des entreprises, les taux de change, les achats Google Play et ces étapes.
 - L’application n’envoie jamais vos prix, vos dates de paiement ni vos notes par Internet.
@@ -59,7 +59,7 @@ Chaque étape est envoyée une seule fois au maximum. Elle contient son nom, l�
 
 Les étapes ne contiennent jamais le nom de vos factures, de vos abonnements ou des entreprises, ni les catégories, les montants, les dates de paiement ou les notes. Nous demandons à Mixpanel de ne pas déduire d’emplacement à partir de votre adresse IP. Mixpanel conserve ces renseignements aux États-Unis.
 
-La première étape est envoyée à la première ouverture de l’application. Ces étapes ne peuvent pas être désactivées. **Utilisation anonyme**, dans les paramètres, présente chaque étape envoyée depuis votre téléphone, avec l’heure, les données exactes et votre identifiant aléatoire. Désinstaller Dues, ou effacer ses données, supprime l’identifiant de votre téléphone.
+La première étape est envoyée à la première ouverture de l’application. À partir de la version 1.0.3, vous pouvez désactiver ces étapes à tout moment sous **Utilisation anonyme**, dans les paramètres : plus rien n’est envoyé, et celles qui attendaient encore sont supprimées. Le même écran présente chaque étape envoyée depuis votre téléphone, avec l’heure, les données exactes et votre identifiant aléatoire, et garde cette liste après la désactivation. Désinstaller Dues, ou effacer ses données, supprime l’identifiant de votre téléphone.
 
 ## 4. Rappels
 
