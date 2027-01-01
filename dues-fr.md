@@ -1,6 +1,6 @@
 # Politique de confidentialité
 
-*Dernière mise à jour : 29 décembre 2026*
+*Dernière mise à jour : 31 décembre 2026*
 
 Cette politique s’applique à Dues, une application Android de suivi des factures et des abonnements.
 
@@ -11,10 +11,10 @@ Cette politique s’applique à Dues, une application Android de suivi des factu
 ## 1. En bref
 
 - Ce que vous entrez dans Dues est enregistré sur votre téléphone. Nous n’avons aucun serveur et ne le recevons jamais.
-- Il n’y a ni compte, ni publicité, ni outil de rapport de plantage de notre part.
-- Dues signale au plus cinq étapes anonymes, comme « une première facture a été ajoutée », pour nous aider à savoir si l’application est utile et à peu près où elle est utilisée. Elles ne disent jamais ce que vous avez ajouté. L’application vous montre toutes celles qu’elle a envoyées, et vous pouvez les désactiver.
+- Il n’y a ni compte ni publicité.
+- Dues envoie des événements d’utilisation anonymes, comme « une facture a été ajoutée » ou « les paramètres ont été ouverts », pour nous aider à savoir comment l’application est utilisée, et à peu près où. Ils peuvent inclure une catégorie, mais jamais les noms, les entreprises, ce que vous payez ni quand. L’application vous montre les derniers, et vous pouvez les désactiver.
 - Dues ne se connecte jamais à votre banque ni aux entreprises que vous payez.
-- L’application se connecte à Internet pour quatre choses : les logos des entreprises, les taux de change, les achats Google Play et ces étapes.
+- L’application se connecte à Internet pour quatre choses : les logos des entreprises, les taux de change, les achats Google Play et ces événements.
 - L’application n’envoie jamais vos prix, vos dates de paiement ni vos notes par Internet.
 
 ## 2. Renseignements enregistrés sur votre téléphone
@@ -45,21 +45,34 @@ Google Play s’occupe de l’achat unique. Nous ne recevons pas les renseigneme
 
 Dues vérifie auprès de Google Play, sur votre téléphone, si vous avez acheté l’accès à vie. Nous n’envoyons pas votre achat à un serveur qui nous appartient.
 
-### Étapes d’utilisation (Mixpanel)
+### Événements d’utilisation (Mixpanel)
 
-Dues indique à Mixpanel, un service d’analyse, quand chacune de ces étapes se produit pour la première fois sur votre téléphone :
+Dues envoie des événements d’utilisation à Mixpanel, un service d’analyse, pour nous aider à savoir quelles parties de l’application servent et où elle peut être améliorée.
 
-- l’application est ouverte
-- une première facture ou un premier abonnement est ajouté
-- un jour de paie est défini
-- l’écran de paiement est ouvert
-- l’accès à vie est acheté
+Jusqu’à la version 1.0.6, il y en a cinq, chacun envoyé une seule fois au maximum : l’application est ouverte pour la première fois, une première facture ou un premier abonnement est ajouté, un jour de paie est défini, l’écran de paiement est ouvert et l’accès à vie est acheté.
 
-Chaque étape est envoyée une seule fois au maximum. Elle contient son nom, l’heure, la version de l’application et un identifiant aléatoire créé pour cette installation. Cet identifiant ne provient ni de votre téléphone, ni de votre compte Google, ni de ce que vous avez entré, et nous n’utilisons pas d’identifiant publicitaire.
+À partir de la version 1.0.7, Dues envoie aussi un événement chaque fois que vous :
 
-Les étapes ne contiennent jamais le nom de vos factures, de vos abonnements ou des entreprises, ni les catégories, les montants, les dates de paiement ou les notes. À partir de la version 1.0.4, Mixpanel se sert de l’adresse IP d’où provient chaque étape pour ajouter une ville, une région et un pays approximatifs, afin que nous sachions où Dues est utilisée. Mixpanel indique ne pas conserver l’adresse IP elle-même. Dues ne demande jamais la position de votre téléphone. Mixpanel conserve ces renseignements aux États-Unis.
+- ouvrez l’application ou l’un de ses écrans
+- ajoutez, modifiez, annulez, reprenez ou supprimez une facture ou un abonnement, ou inscrivez un paiement
+- ouvrez la page d’annulation d’une entreprise depuis l’application (sans dire laquelle)
+- changez un réglage, ou enregistrez ou restaurez une sauvegarde
+- ouvrez l’écran de paiement, commencez un achat, ou le terminez, l’annulez ou le voyez échouer
+- demandez à un assistant de votre téléphone d’ajouter ou de modifier une facture
 
-La première étape est envoyée à la première ouverture de l’application. À partir de la version 1.0.3, vous pouvez désactiver ces étapes à tout moment sous **Utilisation anonyme**, dans les paramètres : plus rien n’est envoyé, et celles qui attendaient encore sont supprimées. Le même écran présente chaque étape envoyée depuis votre téléphone, avec l’heure, les données exactes envoyées par votre téléphone et votre identifiant aléatoire, et garde cette liste après la désactivation. Désinstaller Dues, ou effacer ses données, supprime l’identifiant de votre téléphone.
+Chaque événement contient son nom, l’heure, la version de l’application et un identifiant aléatoire créé pour cette installation. À partir de la version 1.0.7, les événements autres que ces cinq premiers peuvent aussi contenir :
+
+- si vous avez l’accès à vie, votre devise par défaut, le nombre de factures et d’abonnements actifs que vous suivez, et si les rappels, les logos, l’accès des assistants et un jour de paie sont activés
+- pour une facture ou un abonnement : sa catégorie (comme « maison » ou « santé »), sa fréquence, et s’il s’agit d’un essai ou d’un montant variable
+- pour un réglage : votre choix, comme le thème ou le nombre de jours d’avance des rappels
+- pour un achat : le prix de l’accès à vie, sa devise, la durée approximative du paiement et, s’il a échoué, la raison
+- les étiquettes de campagne du lien qui vous a mené à la boutique, comme « reddit », que Google Play transmet à l’application
+
+Les événements ne contiennent jamais le nom de vos factures, de vos abonnements ou des entreprises, ce que vous payez, les dates de paiement, la date de votre jour de paie ni les notes. L’identifiant aléatoire ne provient ni de votre téléphone, ni de votre compte Google, ni de ce que vous avez entré, et nous n’utilisons pas d’identifiant publicitaire.
+
+À partir de la version 1.0.4, Mixpanel se sert de l’adresse IP d’où provient chaque événement pour ajouter une ville, une région et un pays approximatifs, afin que nous sachions où Dues est utilisée. Mixpanel indique ne pas conserver l’adresse IP elle-même. Dues ne demande jamais la position de votre téléphone. Mixpanel conserve ces renseignements aux États-Unis.
+
+Le premier événement est envoyé à la première ouverture de l’application. À partir de la version 1.0.3, vous pouvez désactiver ces événements à tout moment sous **Utilisation anonyme**, dans les paramètres : plus rien n’est envoyé, et ceux qui attendaient encore sont supprimés. Le même écran présente les événements de votre téléphone (à partir de la version 1.0.7, ces cinq premiers et les 100 derniers des autres), avec l’heure, les données exactes envoyées par votre téléphone et votre identifiant aléatoire, et garde cette liste après la désactivation. Désinstaller Dues, ou effacer ses données, supprime l’identifiant de votre téléphone.
 
 ## 4. Rappels
 
@@ -78,7 +91,7 @@ Ces entreprises traitent les données selon leurs propres politiques :
 - [Brandfetch](https://brandfetch.com/) : logos et recherche d’entreprises
 - [Frankfurter](https://frankfurter.dev/) : taux de change
 - [Google](https://policies.google.com/privacy) : achats Google Play
-- [Mixpanel](https://mixpanel.com/legal/privacy-policy/) : étapes d’utilisation
+- [Mixpanel](https://mixpanel.com/legal/privacy-policy/) : événements d’utilisation
 
 Nous ne vendons pas vos données et ne les communiquons à personne d’autre.
 
@@ -88,7 +101,7 @@ Vos données restent sur votre téléphone jusqu’à ce que vous les supprimiez
 
 Nous n’avons aucune copie de ce que vous avez entré dans Dues : nous ne pouvons donc pas le récupérer, le consulter ni le supprimer pour vous.
 
-Les étapes déjà envoyées restent dans notre compte Mixpanel. Elles ne portent qu’un identifiant aléatoire : nous ne pouvons pas savoir lesquelles viennent de vous, sauf si vous nous donnez cet identifiant. Pour les faire supprimer, envoyez-nous par courriel l’identifiant affiché sous **Utilisation anonyme** dans les paramètres. Copiez-le avant de désinstaller Dues, car il ne pourra pas être récupéré ensuite.
+Les événements déjà envoyés restent dans notre compte Mixpanel. Ils ne portent qu’un identifiant aléatoire : nous ne pouvons pas savoir lesquels viennent de vous, sauf si vous nous donnez cet identifiant. Pour les faire supprimer, envoyez-nous par courriel l’identifiant affiché sous **Utilisation anonyme** dans les paramètres. Copiez-le avant de désinstaller Dues, car il ne pourra pas être récupéré ensuite.
 
 ## 8. Sécurité
 
